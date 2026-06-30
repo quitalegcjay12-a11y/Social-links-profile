@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --main-green: hsl(75, 94%, 57%);
+  --main-white: hsl(0, 0%, 100%);
+  --gray-700: hsl(0, 0%, 20%);
+  --gray-800: hsl(0, 0%, 12%);
+  --gray-900: hsl(0, 0%, 8%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--gray-900);
+}
+
+.container {
+  background-color: var(--gray-800);
+  width: 350px;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: var(--main-white);
+  margin-bottom: 8px;
+}
+
+.profile-card .location {
+  font-size: 0.875rem;
+  color: var(--main-green);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.profile-card .bio {
+  font-size: 0.875rem;
+  color: var(--main-white);
+  font-weight: 700;
+  margin: 18px 0 15px 0;
+}
+
+.profile-card button {
+  background-color: var(--gray-700);
+  border: none;
+  font-weight: 600;
+  color: var(--main-white);
+  padding: 15px 16px;
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.profile-card button:hover {
+  background-color: var(--main-green);
+  color: var(--gray-700);
+  cursor: pointer;
+}
+
+.profile-card button:focus {
+  background-color: var(--main-green);
+  color: var(--gray-700);
+  cursor: pointer;
+}
